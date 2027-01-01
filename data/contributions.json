@@ -1,22 +1,22 @@
 {
   "username": "Pritam-72",
-  "generated_at": "2026-12-31T06:33:57Z",
+  "generated_at": "2027-01-01T06:33:21Z",
   "range": {
     "start": "2025-12-28",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
-  "total_contributions": 659,
-  "active_days": 226,
+  "total_contributions": 660,
+  "active_days": 227,
   "avg_per_active_day": 2.9,
   "current_streak": {
-    "length": 95,
+    "length": 96,
     "start": "2026-09-27",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "longest_streak": {
-    "length": 95,
+    "length": 96,
     "start": "2026-09-27",
-    "end": "2026-12-30"
+    "end": "2026-12-31"
   },
   "best_day": {
     "date": "2026-03-19",
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-12",
-      "total": 65
+      "total": 66
+    },
+    {
+      "month": "2027-01",
+      "total": 0
     }
   ],
   "days": [
@@ -1919,6 +1923,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
